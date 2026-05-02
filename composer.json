@@ -1,0 +1,43 @@
+{
+    "name": "jersey-mike/imsb-tool-link",
+    "description": "Round-trip CSV bridge between Laravel Eloquent models and the USPS Intelligent Mail for Small Business (IMsb) Tool.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "usps", "imsb", "intelligent-mail", "mailing", "csv"],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/view": "^11.0|^12.0",
+        "league/csv": "^9.16",
+        "phpoffice/phpspreadsheet": "^2.2|^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "JerseyMike\\ImsbLink\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JerseyMike\\ImsbLink\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "JerseyMike\\ImsbLink\\ImsbServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
